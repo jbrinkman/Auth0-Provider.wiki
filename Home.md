@@ -1,0 +1,2 @@
+The DNN Auth0 provider is an authentication provider that allows you to use Auth0 for your DNN authentication requirements.  Auth0 is a leading SaaS Identity and Access Management platform that simplifies integrating a variety of authentication solutions into your application. With support for over 35+ providers like Facebook, Google, LinkedIn, Box, Salesforce and Azure AD, Auth0 removes the complexity of learning each individual platform.
+
