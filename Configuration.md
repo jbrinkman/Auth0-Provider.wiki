@@ -1,5 +1,5 @@
 [PLACEHOLDER]
 1. Default.aspx change
-2. Web.config changes
-   a. Assembly binding Newtonsoft
-   b. UnobtrusiveValidationMode
+1. Web.config changes
+    1. Assembly binding Newtonsoft
+    1. UnobtrusiveValidationMode
